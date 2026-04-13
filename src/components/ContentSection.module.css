@@ -1,0 +1,136 @@
+.content {
+  background: var(--c-bg);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 120px 0;
+  border-top: 1px solid var(--c-border);
+}
+
+.inner {
+  width: min(1100px, 90vw);
+  margin: 0 auto;
+}
+
+.eyebrow {
+  font-size: 0.65rem;
+  font-weight: 300;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--c-accent);
+  margin-bottom: 1.5rem;
+}
+
+.heading {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 6vw, 6rem);
+  font-weight: 400;
+  line-height: 1.05;
+  color: var(--c-text);
+  margin-bottom: 5rem;
+  letter-spacing: 0.01em;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  border-top: 1px solid var(--c-border);
+}
+
+.card {
+  padding: 3rem 2rem 3rem 0;
+  border-right: 1px solid var(--c-border);
+  will-change: transform, opacity;
+}
+
+.card:last-child {
+  border-right: none;
+  padding-right: 0;
+  padding-left: 2rem;
+}
+
+.card:nth-child(2) {
+  padding-left: 2rem;
+}
+
+.cardNumber {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 4rem;
+  color: rgba(240,237,232,0.08);
+  line-height: 1;
+  margin-bottom: 1.5rem;
+  letter-spacing: -0.02em;
+}
+
+.cardTitle {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: var(--c-text);
+  margin-bottom: 0.75rem;
+  letter-spacing: 0.02em;
+}
+
+.cardDesc {
+  font-size: 0.875rem;
+  line-height: 1.7;
+  color: rgba(240,237,232,0.4);
+  font-weight: 300;
+  max-width: 260px;
+}
+
+.cta {
+  margin-top: 6rem;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.ctaLine {
+  flex: 1;
+  height: 1px;
+  background: var(--c-border);
+}
+
+.ctaText {
+  font-size: 0.65rem;
+  font-weight: 300;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: rgba(240,237,232,0.25);
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  .cards {
+    grid-template-columns: 1fr;
+    border-top: none;
+  }
+
+  .card {
+    padding: 2rem 0;
+    border-right: none;
+    border-top: 1px solid var(--c-border);
+  }
+
+  .card:last-child {
+    padding-left: 0;
+  }
+
+  .card:nth-child(2) {
+    padding-left: 0;
+  }
+
+  .cta {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+
+  .ctaLine {
+    width: 60px;
+    flex: none;
+  }
+}
